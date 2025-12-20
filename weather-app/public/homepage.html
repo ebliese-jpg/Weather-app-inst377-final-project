@@ -1,0 +1,90 @@
+<html>
+    <head>
+        <title>Weather Right Now</title>
+        <link rel="stylesheet" href="homepage.css">
+        <script src="homepage.js" defer></script>
+        <style>
+            #lat-lon {
+                display: none;
+            }
+        </style>
+    </head>
+   
+    <header>
+        <div class="header-content">
+            <img 
+            src="https://www.freeiconspng.com/uploads/weather-icon-14.png" 
+            alt="fake weather logo"
+            class="weather-logo">
+            
+            <h1>Weather Right Now</h1>
+        </div>
+    </header>
+     
+    <nav id="main-nav">
+        <ul>
+            <li><a href="datapage.html">Search</a></li>
+            <li><a href="homepage.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+        </ul>
+    </nav>
+
+    <body>
+        
+        <div class="weather-container">
+            
+            <div class="temp-rn" id="temp-rn">
+                <h3 id="place-name">"name"</h3>
+                <h4 id="region"></h4>
+                <p id="lat-lon"></p>
+                <h2 id="current-temp">current temp</h2>
+                <p id="feels-like">"feelslike"</p>
+                
+            </div>
+        
+            <div class="image-container">
+                <div class="weatherImg">
+                
+                    <img id="weather-icon"/>
+                    <h4 id="weather-des"></h4>
+                </div>
+            </div>
+        </div>
+        <div class="remaining-Data-container">
+            <div class="statusAffectsBox">
+                <h3 id="time-recorded"></h3>
+            </div>
+            <div class="statusAffectsBox">
+                <h3 id="humidity"></h3>
+            </div>
+            <div class="statusAffectsBox">
+                <h3 id="percip"></h3>
+            </div>
+        </div>
+
+       <br>
+
+        <div id="graphDiv">
+            <h2 id="sub-header"><b>Local Temperature Trends: </b></h2>
+            <br>
+            <h3 id="temp-trends">Average Temperature by Hour</h3>
+            
+
+            <div id="chartDiv">
+                <canvas id="hourlyTempChart"></canvas>
+            </div>
+        </div>
+        <br>
+        <br>
+        <br>
+        <div id="graphDivlst7days">
+            <h3 id="temp-trends">Temperature for next 7 days</h3>
+            <div id="chartDivlst7days">
+                <canvas id="dailyTempChart"></canvas>
+            </div>
+
+        </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js" defer></script>
+    </body>
+</html>

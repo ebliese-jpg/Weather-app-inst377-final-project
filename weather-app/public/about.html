@@ -1,0 +1,76 @@
+<html>
+    <head>
+        <title>About Page</title>
+        <link rel="stylesheet" href="about.css">
+        <script src="about.js" defer></script>
+
+    </head>
+
+    <header>
+        <div class="header-content">
+            <img 
+            src="https://www.freeiconspng.com/uploads/weather-icon-14.png" 
+            alt="weather logo"
+            class="weather-logo">
+            
+            <h1>Weather Right Now</h1>
+        </div>
+    </header>
+     
+    <nav id="main-nav">
+        <ul>
+            <li><a href="datapage.html">Search</a></li>
+            <li><a href="homepage.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+        </ul>
+    </nav>
+
+    <body>
+        
+        <h2>About this Project</h2>
+        <p>This weather dashbord was created as the final project for a
+            Dynamic Web Application course. </p>
+        <p>Big thanks to the Public Api's I used:</p>
+        <ul>
+            <li>Open-Meteo: <a href="https://open-meteo.com/">https://open-meteo.com/</a></li>
+            <li>Weatherstack: <a href="https://weatherstack.com/">https://weatherstack.com/</a></li>
+            <li>Weather-api: <a href="https://github.com/robertoduessmann/weather-api.git">https://github.com/robertoduessmann/weather-api.git</a></li>
+        </ul>
+        <p>And big thanks to the JS libraries I used:</p>
+        <ul>
+            <li>Chart.js <a href="https://www.chartjs.org/docs/latest/">https://www.chartjs.org/docs/latest/</a></li>
+            <li>annyang <a href="https://github.com/TalAter/annyang.git">https://github.com/TalAter/annyang.git</a></li>
+        </ul>
+
+        <hr>
+        <h2>Questions, comments, concerns?</h2>
+        <div class="comments-Container">
+            <form name="contactForm" onsubmit= "addUserNotesToDataBase(); return false;">
+                <label for="name">Name: </label>
+                <input type="text" id="name" required>
+                <br>
+                <br>
+                <label for="questions-concerns">Comments:</label>
+                <br>
+                <textarea name="comments" id="questionsConcerns" col="200" row="100"></textarea>
+                <br>
+                <br>
+                <input type="submit" id="submit-button" class="submit-button">
+            </form>
+        </div>
+
+        <script type="text/javascript">
+            function validateText() {
+                var validation = /[!@#$%^&*()_+\-=\[\]{};':"\\|,.<>\/?]+/;
+
+                if (validation.test(document.contactForm.name.value)){
+                    event.preventDefault();
+                    alert('Special Charater not allowed')
+                    return;
+                }
+
+                addUserNotesToDataBase();
+            }
+        </script>
+    </body>
+</html>

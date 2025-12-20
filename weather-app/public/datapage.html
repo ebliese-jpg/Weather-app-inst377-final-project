@@ -1,0 +1,74 @@
+<html>
+    <head>
+        <title>Search Weather</title>
+        <link rel="stylesheet" href="datapage.css">
+        <script src="datapage.js" defer></script>
+        <style>
+            #searchResults {
+                display: none;
+            }
+            #loadingMessage {
+                display: none;
+            }
+        </style>
+    </head>
+
+    <header>
+        <div class="header-content">
+            <img 
+            src="https://www.freeiconspng.com/uploads/weather-icon-14.png" 
+            alt="weather logo"
+            class="weather-logo">
+            
+            <h1>Weather Right Now</h1>
+        </div>
+    </header>
+     
+    <nav id="main-nav">
+        <ul>
+            <li><a href="datapage.html">Search</a></li>
+            <li><a href="homepage.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+        </ul>
+    </nav>
+    <body>
+        
+        <h2 id="search-instructions"><b> Look up the Current Temperature in other locations! 🌦️</b></h2>
+
+        <h3 id="search-note">Use search bar below:</h3>
+
+        
+        <div class="city-search">
+            <form name= "searchCitys" id="search-city" onsubmit="populateTable()">
+                <input type="text" id="userInput" placeholder="Search by City...">
+                <input type="submit" id="search-button" value="Search">
+            </form>
+        </div>
+
+        <h2 id="loadingMessage"> Loading...</h2>
+
+        <div class="results-container">
+            <table id="searchResults">
+                <tr>
+                    <th>City: </th>
+                    <th>Temperature: </th>
+                    <th>Description:</th>
+                </tr>
+            </table>
+        </div>
+
+        <div id="vcInstructions">
+            <br>
+            <h3 id="search-instructions"> You can use voice command on this page!</h3>
+            <h5 id="search-instructions">To activate voice command, turn the microphone button on and say "Look up [City Name]. For example, say "Look up Berlin!"</h5>
+            <div class= "mpButton-container">
+                <button class="buttonOn" onclick="startAnnyang()">Turn on Microphone</button>
+                <button class="buttonOff" onclick="stopAnnyang()">Turn off Microphone</button>
+            </div>
+        </div>
+        <script src="//cdnjs.cloudflare.com/ajax/libs/annyang/2.6.1/annyang.min.js"></script>
+
+
+    </body>
+
+</html>

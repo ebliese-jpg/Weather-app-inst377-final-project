@@ -1,0 +1,231 @@
+html {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: whitesmoke;
+    margin: 0;
+    padding: 0;
+    
+}
+
+header {
+    margin: 0;
+    padding: 10px;
+    background-color: ffc300;
+    text-align: left;
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.weather-logo {
+    width: 40px;
+    height: auto;
+}
+
+#main-nav {
+    text-align: center;
+    background-color: ffdd00;
+    box-shadow: 0 0 5px rgb(227, 185, 0);
+}
+
+#main-nav ul {
+    margin: 0;
+    padding: 0; 
+    list-style: none;
+}
+#main-nav li {
+    display: inline-block;
+    padding: 15px;
+    margin: 0 20px;
+}
+
+#main-nav a {
+    color: black;
+    text-decoration: none;
+}
+
+#main-nav li:hover {
+    background-color: ffea00;
+    color: aliceblue;
+    cursor: pointer;
+   
+}
+
+#search-instructions {
+    padding-left: 20px;
+}
+
+#search-note {
+    text-align: center;
+}
+
+#vcInstructions {
+    background-color: 94B5E5;
+    margin-top: 40px;
+    gap: 20px;
+    padding-left: 40px;
+
+}
+.mpButton-container {
+    padding: 20px ;
+    text-align: center;
+    
+}
+
+.buttonOff {
+
+  align-items: center;
+  background-clip: padding-box;
+  background-color: #fa6400;
+  border: 1px solid transparent;
+  border-radius: .25rem;
+  box-shadow: rgba(0, 0, 0, 0.02) 0 1px 3px 0;
+  box-sizing: border-box;
+  color: #fff;
+  cursor: pointer;
+  display: inline-flex;
+  font-family: system-ui,-apple-system,system-ui,"Helvetica Neue",Helvetica,Arial,sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  justify-content: center;
+  line-height: 1.25;
+  margin: 0;
+  min-height: 3rem;
+  padding: calc(.875rem - 1px) calc(1.5rem - 1px);
+  position: relative;
+  text-decoration: none;
+  transition: all 250ms;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  vertical-align: baseline;
+  width: auto;
+}
+
+.buttonOff:hover,
+.buttonOff:focus {
+  background-color: #fb8332;
+  box-shadow: rgba(0, 0, 0, 0.1) 0 4px 12px;
+}
+
+.buttonOff:hover {
+  transform: translateY(-1px);
+}
+
+.buttonOff:active {
+  background-color: #c85000;
+  box-shadow: rgba(0, 0, 0, .06) 0 2px 4px;
+  transform: translateY(0);
+}
+
+
+
+.buttonOn {
+  align-items: center;
+  background-clip: padding-box;
+  background-color: #fa6400;
+  border: 1px solid transparent;
+  border-radius: .25rem;
+  box-shadow: rgba(0, 0, 0, 0.02) 0 1px 3px 0;
+  box-sizing: border-box;
+  color: #fff;
+  cursor: pointer;
+  display: inline-flex;
+  font-family: system-ui,-apple-system,system-ui,"Helvetica Neue",Helvetica,Arial,sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  justify-content: center;
+  line-height: 1.25;
+  margin: 0;
+  min-height: 3rem;
+  padding: calc(.875rem - 1px) calc(1.5rem - 1px);
+  position: relative;
+  text-decoration: none;
+  transition: all 250ms;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  vertical-align: baseline;
+  width: auto;
+}
+
+.buttonOn:hover,
+.buttonOn:focus {
+  background-color: #fb8332;
+  box-shadow: rgba(0, 0, 0, 0.1) 0 4px 12px;
+}
+
+.buttonOn:hover {
+  transform: translateY(-1px);
+}
+
+.buttonOn:active {
+  background-color: #c85000;
+  box-shadow: rgba(0, 0, 0, .06) 0 2px 4px;
+  transform: translateY(0);
+}
+.city-search {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+#search-city {
+    display: flex;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    overflow: hidden;
+    width: 400px;
+}
+
+#userInput {
+    flex: 1;
+    padding: 10px 15px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    
+}
+
+#search-button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 0 15px;
+    cursor: pointer;
+    
+}
+
+#search-button:hover {
+    background-color: #0056b3;
+}
+
+#searchResults {
+    text-align: center;
+    padding: 10px;
+    border-collapse: collapse;
+}
+
+.results-container {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+th, td {
+    padding: 20px;
+}
+
+#loadingMessage {
+    text-align: center;
+    color: #0056b3;
+}

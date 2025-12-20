@@ -1,0 +1,113 @@
+html {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: whitesmoke;
+    margin: 0;
+    padding: 0;
+    
+}
+
+h2, p {
+    padding-left: 20px;
+}
+
+header {
+    margin: 0;
+    padding: 10px;
+    background-color: ffc300;
+    text-align: left;
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.weather-logo {
+    width: 40px;
+    height: auto;
+}
+
+#main-nav {
+    text-align: center;
+    background-color: ffdd00;
+    box-shadow: 0 0 5px rgb(227, 185, 0);
+}
+
+#main-nav ul {
+    margin: 0;
+    padding: 0; 
+    list-style: none;
+}
+#main-nav li {
+    display: inline-block;
+    padding: 15px;
+    margin: 0 20px;
+}
+
+#main-nav a {
+    color: black;
+    text-decoration: none;
+}
+
+#main-nav li:hover {
+    background-color: ffea00;
+    color: aliceblue;
+    cursor: pointer;
+   
+}
+
+
+.comments-Container {
+    padding-left: 20px;
+}
+
+
+
+
+/* CSS */
+.submit-button {
+  background-color: #e1ecf4;
+  border-radius: 3px;
+  border: 1px solid #7aa7c7;
+  box-shadow: rgba(255, 255, 255, .7) 0 1px 0 0 inset;
+  box-sizing: border-box;
+  color: #39739d;
+  cursor: pointer;
+  display: inline-block;
+  font-family: -apple-system,system-ui,"Segoe UI","Liberation Sans",sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.15385;
+  margin: 0;
+  outline: none;
+  padding: 8px .8em;
+  position: relative;
+  text-align: center;
+  text-decoration: none;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  vertical-align: baseline;
+  white-space: nowrap;
+}
+
+.submit-button:hover,
+.submit-button:focus {
+  background-color: #b3d3ea;
+  color: #2c5777;
+}
+
+.submit-button:focus {
+  box-shadow: 0 0 0 4px rgba(0, 149, 255, .15);
+}
+
+.submit-button:active {
+  background-color: #a0c7e4;
+  box-shadow: none;
+  color: #2c5777;
+}
